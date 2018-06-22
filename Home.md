@@ -3,7 +3,7 @@
 
 ## Entrega 1
 
-Artefatos de Negócios : [FindClass.Artefatos]()<br>
+Artefatos de Negócios : [FindClass.Artefatos](https://github.com/MateusResendeR/FindClassAPP/wiki/Artefatos-de-neg%C3%B3cio)<br>
 
 ## Entrega 2
 
