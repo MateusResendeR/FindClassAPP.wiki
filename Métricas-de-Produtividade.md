@@ -1,4 +1,4 @@
-# Metricas de Produtividade
+# Métricas de Produtividade
 
 ## Dados do GitHub 
 Nos trás o número de commits realizados por cada integrante do grupo, número de inserções e remoções de linhas de código e número de merges realizados.
