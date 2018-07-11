@@ -1,0 +1,2 @@
+[US Cadastro](https://github.com/MateusResendeR/FindClassAPP/commit/85d56e86f0dc883f9dd457706a05988071e17c37)<br>
+[Travis](https://github.com/MateusResendeR/FindClassAPP/commit/4ff415dbe007293afd8ab7ad8bfa2a0f06243417)
