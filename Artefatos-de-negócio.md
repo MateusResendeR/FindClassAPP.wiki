@@ -1,6 +1,7 @@
 ## Artefatos de negócio
 
 Pitch : [FindClass.pitch](https://bit.ly/2KZLyVn)<br>
+Pitch Atualizado : [FindClass.pitch](https://prezi.com/view/o5FxMQl4R1NVmxahmYfm/)<br>
 Canvas : [FindClass.canvas](https://1drv.ms/u/s!AvJTwMy6hYJziW7KF3d3XLYLpaPT)<br>
 Matriz de avaliação de valor : [FindClass.matriz](https://bit.ly/2IqTJbR)<br>
 ---------------------------------------------------------------------------------
