@@ -1,7 +1,7 @@
 ## Artefatos de negócio
 
 Pitch : [FindClass.pitch](https://bit.ly/2KZLyVn)<br>
-Canvas : [FindClass.canvas](https://bit.ly/2k3EpY7)<br>
+Canvas : [FindClass.canvas](https://1drv.ms/u/s!AvJTwMy6hYJziW7KF3d3XLYLpaPT)<br>
 Matriz de avaliação de valor : [FindClass.matriz](https://bit.ly/2IqTJbR)<br>
 ---------------------------------------------------------------------------------
 ### Informações sobre a matriz de avaliação de valor
